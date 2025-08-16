@@ -40,3 +40,14 @@ int main() {
                 }
             }
         }
+	  else if (choice == 3) {
+            int num;
+            printf("Enter task number to mark as done: ");
+            scanf("%d", &num);
+            if (num > 0 && num <= count) {
+                tasks[num - 1].done = 1;
+                printf("Task marked as done!\n");
+            } else {
+                printf("Invalid task number!\n");
+            }
+        }
