@@ -6,3 +6,7 @@ struct Task {
     char text[MAX_LEN];
     int done;
 };
+int main() {
+    struct Task tasks[MAX_TASKS];
+    int choice, count = 0, i;
+
