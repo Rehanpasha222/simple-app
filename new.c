@@ -55,3 +55,7 @@ int main() {
             printf("Exiting app... Goodbye!\n");
             break;
         }
+	  else {
+            printf("Invalid choice! Try again.\n");
+        }
+    }
