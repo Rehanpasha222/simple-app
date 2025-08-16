@@ -30,3 +30,13 @@ int main() {
                 printf("Task list is full!\n");
             }
         }
+	  else if (choice == 2) {
+            printf("\n--- Your Tasks ---\n");
+            if (count == 0) {
+                printf("No tasks yet.\n");
+            } else {
+                for (i = 0; i < count; i++) {
+                    printf("%d. [%c] %s\n", i + 1, tasks[i].done ? 'X' : ' ', tasks[i].text);
+                }
+            }
+        }
