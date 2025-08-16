@@ -51,3 +51,7 @@ int main() {
                 printf("Invalid task number!\n");
             }
         }
+	  lse if (choice == 4) {
+            printf("Exiting app... Goodbye!\n");
+            break;
+        }
