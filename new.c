@@ -59,3 +59,5 @@ int main() {
             printf("Invalid choice! Try again.\n");
         }
     }
+ return 0;
+}
