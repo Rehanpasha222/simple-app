@@ -18,3 +18,15 @@ int main() {
         printf("Enter your choice: ");
         scanf("%d", &choice);
         getchar();
+	 if (choice == 1) {
+            if (count < MAX_TASKS) {
+                printf("Enter task: ");
+                fgets(tasks[count].text, MAX_LEN, stdin);
+                tasks[count].text[strcspn(tasks[count].text, "\n")] = '\0'; // remove newline
+                tasks[count].done = 0;
+                count++;
+                printf("Task added!\n");
+            } else {
+                printf("Task list is full!\n");
+            }
+        }
